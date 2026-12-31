@@ -1,43 +1,19 @@
-# 🔮 Tử Vi Lá Số: AI Birth Chart Reader
+# Tử Vi Lá Số: AI Birth Chart Reader
 
-A web app that turns a **Tử Vi (Vietnamese Purple Star astrology) birth chart** into a personalised, easy to read report, written by an AI that is only allowed to reason from a classic reference book.
+> A web app that turns a Tử Vi (Vietnamese Purple Star astrology) birth chart into a personalised four chapter report, written by an AI that may only reason from a classic reference book.
 
-> **Language note:** the app's interface and its reports are intentionally in **Vietnamese**, because they are written for Vietnamese users. The code comments and this README are in English.
+**Language note:** the interface and reports are intentionally in Vietnamese for their audience. This README and the code comments are in English.
 
-## ✨ Overview
+## Role & What I Built
 
-Traditional Tử Vi readings are long, full of jargon, and often give the same advice to a child and a retiree. This project explores how **AI assisted product design** can make them personal and practical:
+**Solo project: product design, UX and content design, prompt design and AI assisted development.**
 
-* Users **paste a birth chart** (lá số) and the app converts it into structured data
-* A short **context survey**, tailored to the user's age group, captures their real situation (study, work, family, health)
-* An LLM writes a **four chapter report**, grounded only in passages from the reference book *Tử Vi Đẩu Số Tân Biên* and in the user's context
-* A **daily page** shows today's Trực (one of the 12 day officers in the Vietnamese almanac) with advice adjusted to the user's age
+* Designed the **user journey**: paste a chart, answer a short survey, read the report, ask follow up questions
+* Wrote a **context survey for each age group** and advice rules for four life stages
+* Designed the **prompt flow**, where each chapter receives only the book passages and context it needs
+* Built the **web server, storage, sign in and Word export** through AI pair programming with Cursor
 
-The app was designed and built through **AI assisted development (vibe coding)** with Cursor, with a strong focus on content design and making a complex domain approachable.
-
-## 🧭 UX & Content Design Highlights
-
-* **Age aware advice**: advice is rewritten for four life stages (children, young people, adults, over 60), so a child is never advised about money or investments
-* **Context before content**: the survey runs before the analysis, and the answers are woven into all four chapters
-* **Grounded, not invented**: the AI only receives the book passages relevant to each chapter, which keeps the readings consistent and avoids overloading the model
-* **Readable structure**: a table of contents with sub sections (overview, each palace, each month) lets users jump straight to what they care about
-* **Guest friendly privacy**: guests can paste a chart, read the report, download it and ask questions; everything is deleted when they close the page. Only signed in users have their charts and conversations saved
-* **Family profiles**: one account can store several named charts, for example everyone in a family
-
-## 📖 Report Structure
-
-Each report is written chapter by chapter, with each chapter receiving only its own context:
-
-| Chapter | Content | Context given to the AI |
-| --- | --- | --- |
-| 1. Overview of destiny | Four short sections on the person's overall chart, with advice matched to their age group | Four Pillars knowledge and the book's Yin Yang / Five Elements rules |
-| 2. The 12 palaces | Each palace in three paragraphs: everyday life, visible influences (tam hợp) and hidden influences (nhị hợp) | Knowledge of the 14 main stars from the book |
-| 3. This year's fortune | Key events of the year, then a month by month outlook with age appropriate topics | Annual stars and the 12 months calculated per the book |
-| 4. Action guide | A table of the 12 Trực: favourable or not, what to do and what to avoid, adjusted for age | Day selection (trạch cát) knowledge |
-
-Reports can be downloaded as **Word documents**, and users can ask follow up questions about their chart in a chat box.
-
-## 🧩 Features
+## Key Features
 
 * Paste a birth chart and convert it to structured JSON
 * Age based context survey
@@ -48,11 +24,40 @@ Reports can be downloaded as **Word documents**, and users can ask follow up que
 * Google sign in, multiple named charts per account
 * Works with **OpenAI** or **Google Gemini**
 
-## 🛠️ Tech Stack
+### UX and content design highlights
 
-`Python` `http.server` `Pydantic` `OpenAI API` `Google Gemini` `pdfplumber` `Word export` `SQLite` `Turso` `Google Sign In` `HTML` `JavaScript` `Lunar JavaScript`
+* **Age aware advice**: advice is rewritten for four life stages (children, young people, adults, over 60), so a child is never advised about money or investments
+* **Context before content**: the survey runs before the analysis, and the answers are woven into all four chapters
+* **Grounded, not invented**: the AI only receives the book passages relevant to each chapter, which keeps the readings consistent and avoids overloading the model
+* **Readable structure**: a table of contents with sub sections (overview, each palace, each month) lets users jump straight to what they care about
+* **Guest friendly privacy**: guests can paste a chart, read the report, download it and ask questions; everything is deleted when they close the page. Only signed in users have their charts and conversations saved
+* **Family profiles**: one account can store several named charts, for example everyone in a family
 
-## 🚀 Getting Started
+## Tech Stack & Skills
+
+**Tech:** `Python` `http.server` `Pydantic` `OpenAI API` `Google Gemini` `pdfplumber` `Word export` `SQLite` `Turso` `Google Sign In` `HTML` `JavaScript` `Lunar JavaScript`
+
+**Skills:** `Content Design` `UX Design` `Personalisation` `Prompt Design` `AI Assisted Development`
+
+## Live Demo
+
+Not deployed. The app runs locally (see [How to Run](#how-to-run)).
+
+## Screenshots
+
+### Birth chart analysis
+
+| Desktop | Mobile |
+| --- | --- |
+| <img src="docs/screenshots/home-desktop.png" width="640" alt="Birth chart analysis, desktop view"> | <img src="docs/screenshots/home-mobile.png" width="200" alt="Birth chart analysis, mobile view"> |
+
+### Lunar calendar with daily guidance
+
+| Desktop | Mobile |
+| --- | --- |
+| <img src="docs/screenshots/calendar-desktop.png" width="640" alt="Lunar calendar with daily guidance, desktop view"> | <img src="docs/screenshots/calendar-mobile.png" width="200" alt="Lunar calendar with daily guidance, mobile view"> |
+
+## How to Run
 
 ```powershell
 python -m venv venv
@@ -85,9 +90,22 @@ The small knowledge files in `tai_lieu/*.json` (Four Pillars, main stars, auxili
 
 ### Sample chart
 
-`sample_laso.json` is an **illustrative sample** with fictional birth details, used by `python models.py` to check the chart format.
+`sample_laso.json` is a **fully fictional demo chart** (1 January 2000, "Demo City"), used by `python models.py` to check the chart format.
 
-## 📁 Project Structure
+## Report Structure
+
+Each report is written chapter by chapter, with each chapter receiving only its own context:
+
+| Chapter | Content | Context given to the AI |
+| --- | --- | --- |
+| 1. Overview of destiny | Four short sections on the person's overall chart, with advice matched to their age group | Four Pillars knowledge and the book's Yin Yang / Five Elements rules |
+| 2. The 12 palaces | Each palace in three paragraphs: everyday life, visible influences (tam hợp) and hidden influences (nhị hợp) | Knowledge of the 14 main stars from the book |
+| 3. This year's fortune | Key events of the year, then a month by month outlook with age appropriate topics | Annual stars and the 12 months calculated per the book |
+| 4. Action guide | A table of the 12 Trực: favourable or not, what to do and what to avoid, adjusted for age | Day selection (trạch cát) knowledge |
+
+Reports can be downloaded as **Word documents**, and users can ask follow up questions about their chart in a chat box.
+
+## Project Structure
 
 ```text
 web.py            # Web server and all pages / API routes
@@ -110,12 +128,10 @@ tai_lieu/         # Knowledge files (the book itself is not included)
 du_lieu/          # Database design notes and survey questions (Vietnamese)
 ```
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is built for learning and cultural interest. Astrology readings are for entertainment and reflection only and should not replace professional advice.
 
-## 👩‍💻 Author
+## Author
 
-**Elsa Ngoc Dang**: product design, UX/content design and AI assisted development
-
-[LinkedIn](https://www.linkedin.com/in/ha-bao-ngoc-dang/) · [GitHub](https://github.com/ElsaNgoc)
+**Elsa Ngoc Dang** · [LinkedIn](https://linkedin.com/in/ha-bao-ngoc-dang) · [GitHub](https://github.com/ElsaNgoc)

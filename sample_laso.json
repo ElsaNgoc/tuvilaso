@@ -1,0 +1,242 @@
+{
+  "gioi_tinh": "Nữ",
+  "ngay_sinh": "1/1/2000",
+  "gio_hanh_chinh": "12h00",
+  "gio_mat_troi": "12h00",
+  "am_lich": "Năm Kỷ Mão, ngày 25 tháng 11, giờ Ngọ",
+  "noi_sinh": "Demo City",
+  "am_duong": "Âm Nữ",
+  "ban_menh": "Thành Đầu Thổ",
+  "cuc": "Thổ Ngũ Cục",
+  "khoi_van_tuoi": 5,
+  "than_cu": "MỆNH",
+  "dac_diem": [
+    "Dữ liệu mẫu hư cấu, không phải người thật",
+    "Âm dương thuận lý"
+  ],
+  "nien_hoa": {
+    "loc": "Vũ Khúc tại TÀI",
+    "quyen": "Tham Lang tại DI",
+    "khoa": "Thiên Lương tại TỬ",
+    "ky": "Văn Khúc tại QUAN"
+  },
+  "cung": [
+    {
+      "ten": "MỆNH",
+      "vi_tri": "Ngọ",
+      "can_chi": "Canh Ngọ",
+      "dai_han_tu": 5,
+      "dai_han_den": 14,
+      "chinh_tinh": [
+        "Tử Vi"
+      ],
+      "phu_tinh": [
+        "Lộc Tồn"
+      ],
+      "than_cu": true,
+      "phi_loc": "TỬ",
+      "phi_quyen": "TÀI",
+      "phi_khoa": "TẬT",
+      "phi_ky": "NÔ"
+    },
+    {
+      "ten": "PHỤ",
+      "vi_tri": "Mùi",
+      "can_chi": "Tân Mùi",
+      "dai_han_tu": 15,
+      "dai_han_den": 24,
+      "vo_chinh_dieu": true,
+      "sao_xung": [
+        "Thiên Đồng",
+        "Cự Môn"
+      ],
+      "phu_tinh": [
+        "Kình Dương"
+      ],
+      "phi_loc": "TẬT",
+      "phi_quyen": "TỬ",
+      "phi_khoa": "QUAN",
+      "phi_ky": "PHỐI"
+    },
+    {
+      "ten": "PHÚC",
+      "vi_tri": "Thân",
+      "can_chi": "Nhâm Thân",
+      "dai_han_tu": 25,
+      "dai_han_den": 34,
+      "chinh_tinh": [
+        "Phá Quân"
+      ],
+      "phu_tinh": [
+        "Thiên Việt"
+      ],
+      "tuan": true,
+      "triet": true,
+      "phi_loc": "TỬ",
+      "phi_quyen": "MỆNH",
+      "phi_khoa": "TÀI",
+      "phi_ky": "TÀI"
+    },
+    {
+      "ten": "ĐIỀN",
+      "vi_tri": "Dậu",
+      "can_chi": "Quý Dậu",
+      "dai_han_tu": 35,
+      "dai_han_den": 44,
+      "vo_chinh_dieu": true,
+      "sao_xung": [
+        "Thái Dương",
+        "Thiên Lương"
+      ],
+      "phu_tinh": [],
+      "tuan": true,
+      "triet": true,
+      "phi_loc": "PHÚC",
+      "phi_quyen": "TẬT",
+      "phi_khoa": "NÔ",
+      "phi_ky": "DI"
+    },
+    {
+      "ten": "QUAN",
+      "vi_tri": "Tuất",
+      "can_chi": "Giáp Tuất",
+      "dai_han_tu": 45,
+      "dai_han_den": 54,
+      "chinh_tinh": [
+        "Liêm Trinh",
+        "Thiên Phủ"
+      ],
+      "phu_tinh": [
+        "Văn Khúc",
+        "Hóa Kị"
+      ],
+      "phi_loc": "QUAN",
+      "phi_quyen": "PHÚC",
+      "phi_khoa": "TÀI",
+      "phi_ky": "TỬ"
+    },
+    {
+      "ten": "NÔ",
+      "vi_tri": "Hợi",
+      "can_chi": "Ất Hợi",
+      "dai_han_tu": 55,
+      "dai_han_den": 64,
+      "chinh_tinh": [
+        "Thái Âm"
+      ],
+      "phu_tinh": [],
+      "phi_loc": "BÀO",
+      "phi_quyen": "TỬ",
+      "phi_khoa": "MỆNH",
+      "phi_ky": "NÔ"
+    },
+    {
+      "ten": "DI",
+      "vi_tri": "Tý",
+      "can_chi": "Bính Tý",
+      "dai_han_tu": 65,
+      "dai_han_den": 74,
+      "chinh_tinh": [
+        "Tham Lang"
+      ],
+      "phu_tinh": [
+        "Hữu Bật",
+        "Thiên Khôi",
+        "Hóa Quyền"
+      ],
+      "phi_loc": "TẬT",
+      "phi_quyen": "BÀO",
+      "phi_khoa": "PHỐI",
+      "phi_ky": "QUAN"
+    },
+    {
+      "ten": "TẬT",
+      "vi_tri": "Sửu",
+      "can_chi": "Đinh Sửu",
+      "dai_han_tu": 75,
+      "dai_han_den": 84,
+      "chinh_tinh": [
+        "Thiên Đồng",
+        "Cự Môn"
+      ],
+      "phu_tinh": [],
+      "phi_loc": "NÔ",
+      "phi_quyen": "TẬT",
+      "phi_khoa": "BÀO",
+      "phi_ky": "TẬT"
+    },
+    {
+      "ten": "TÀI",
+      "vi_tri": "Dần",
+      "can_chi": "Bính Dần",
+      "dai_han_tu": 85,
+      "dai_han_den": 94,
+      "chinh_tinh": [
+        "Vũ Khúc",
+        "Thiên Tướng"
+      ],
+      "phu_tinh": [
+        "Tả Phụ",
+        "Hóa Lộc"
+      ],
+      "phi_loc": "TẬT",
+      "phi_quyen": "BÀO",
+      "phi_khoa": "PHỐI",
+      "phi_ky": "QUAN"
+    },
+    {
+      "ten": "TỬ",
+      "vi_tri": "Mão",
+      "can_chi": "Đinh Mão",
+      "dai_han_tu": 95,
+      "dai_han_den": 104,
+      "chinh_tinh": [
+        "Thái Dương",
+        "Thiên Lương"
+      ],
+      "phu_tinh": [
+        "Hóa Khoa"
+      ],
+      "phi_loc": "NÔ",
+      "phi_quyen": "TẬT",
+      "phi_khoa": "BÀO",
+      "phi_ky": "TẬT"
+    },
+    {
+      "ten": "PHỐI",
+      "vi_tri": "Thìn",
+      "can_chi": "Mậu Thìn",
+      "dai_han_tu": 105,
+      "dai_han_den": 114,
+      "chinh_tinh": [
+        "Thất Sát"
+      ],
+      "phu_tinh": [
+        "Văn Xương"
+      ],
+      "phi_loc": "DI",
+      "phi_quyen": "NÔ",
+      "phi_khoa": "DI",
+      "phi_ky": "BÀO"
+    },
+    {
+      "ten": "BÀO",
+      "vi_tri": "Tỵ",
+      "can_chi": "Kỷ Tỵ",
+      "dai_han_tu": 115,
+      "dai_han_den": 124,
+      "chinh_tinh": [
+        "Thiên Cơ"
+      ],
+      "phu_tinh": [
+        "Đà La",
+        "Địa Không",
+        "Địa Kiếp"
+      ],
+      "phi_loc": "TÀI",
+      "phi_quyen": "DI",
+      "phi_khoa": "TỬ",
+      "phi_ky": "QUAN"
+    }
+  ]
+}
